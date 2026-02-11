@@ -112,7 +112,7 @@ WANDERLUST
 ![Jenkins Pipeline](screenshots/jenkins-pipeline.png)
 
 SonarQube dashboard
-![sonar-qube-dashboard](screenshots/csonarqube-dashboard.png)
+![sonar-qube-dashboard](screenshots/sonarqube-dashboard.png)
 
 Trivy scan result
 
