@@ -110,17 +110,18 @@ WANDERLUST
 
 !.Jenkins successful pipeline
 ![Jenkins Pipeline](screenshots/jenkins-pipeline.png)
-SonarQube dashboard
 
+SonarQube dashboard
+![sonar-qube-dashboard](screenshots/csonarqube-dashboard.png)
 
 Trivy scan result
 
 
 Running Docker container
-![alt text](<Screenshot 2026-02-10 235539.png>)
+![docker-conatiner](screenshots/container.png)
 
 Ports 
-
+![port](screenshots/ports.png)
 
 # key Learning From This Project
 📚 Key Learnings
