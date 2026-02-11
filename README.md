@@ -1,106 +1,153 @@
-# Wanderlust - Your Ultimate Travel Blog 🌍✈️
+🌍 Wanderlust – End-to-End DevSecOps CI/CD Pipeline
+📌 Project Overview
 
-WanderLust is a simple MERN travel blog website ✈ This project is aimed to help people to contribute in open source, upskill in react and also master git.
+This repository contains the Wanderlust web application, originally cloned from an open-source repository.
 
-![Preview Image](https://github.com/krishnaacharyaa/wanderlust/assets/116620586/17ba9da6-225f-481d-87c0-5d5a010a9538)
+⚠️ Disclaimer:
+The original application code was not developed by me.
+My primary objective was to implement a complete DevSecOps CI/CD pipeline, integrate security tools, containerize the application, and automate deployment.
+# objective this project
+🎯 Objective
 
-## [Figma Design File](https://www.figma.com/file/zqNcWGGKBo5Q2TwwVgR6G5/WanderLust--A-Travel-Blog-App?type=design&node-id=0%3A1&mode=design&t=c4oCG8N1Fjf7pxTt-1)
-## [Discord Channel](https://discord.gg/FEKasAdCrG)
+The goal of this project was to:
 
-## 🎯 Goal of this project
+Implement a full CI/CD pipeline using Jenkins
 
-At its core, this project embodies two important aims:
+Integrate security tools into the DevOps lifecycle
 
-1. **Start Your Open Source Journey**: It's aimed to kickstart your open-source journey. Here, you'll learn the basics of Git and get a solid grip on the MERN stack and I strongly believe that learning and building should go hand in hand.
-2. **React Mastery**: Once you've got the basics down, a whole new adventure begins of mastering React. This project covers everything, from simple form validation to advanced performance enhancements. And I've planned much more cool stuff to add in the near future if the project hits more number of contributors.
+Perform static code analysis
 
-_I'd love for you to make the most of this project - it's all about learning, helping, and growing in the open-source world._
+Scan dependencies for vulnerabilities
 
-## Setting up the project locally
+Scan Docker images for security issues
 
-### Setting up the Backend
+Containerize the application using Docker
 
-1. **Fork and Clone the Repository**
+Deploy the application automatically
+# project architecture
+🏗️ DevSecOps Architecture
+🔹 CI/CD Tool
 
-   ```bash
-   git clone https://github.com/{your-username}/wanderlust.git
-   ```
+Jenkins (Declarative Pipeline)
 
-2. **Navigate to the Backend Directory**
+🔹 Code Quality & Static Analysis
 
-   ```bash
-   cd backend
-   ```
+SonarQube
 
-3. **Install Required Dependencies**
+🔹 Software Composition Analysis (SCA)
 
-   ```bash
-   npm i
-   ```
+OWASP Dependency-Check
 
-4. **Set up your MongoDB Database**
+🔹 Container Security
 
-   - Open MongoDB Compass and connect MongoDB locally at `mongodb://localhost:27017`.
+Trivy (Docker Image Vulnerability Scanner)
 
-5. **Import sample data**
+🔹 Containerization
 
-   > To populate the database with sample posts, you can copy the content from the `backend/data/sample_posts.json` file and insert it as a document in the `wanderlust/posts` collection in your local MongoDB database using either MongoDB Compass or `mongoimport`.
+Docker
 
-   ```bash
-   mongoimport --db wanderlust --collection posts --file ./data/sample_posts.json --jsonArray
-   ```
+Dockerfile creation
 
-6. **Configure Environment Variables**
+🔹 Deployment
 
-   ```bash
-   cp .env.sample .env
-   ```
+Docker-based deployment
 
-7. **Start the Backend Server**
+Automated deployment via Jenkins pipeline
 
-   ```bash
-   npm start
-   ```
+# CI/CD Pipeline Workflow
 
-   > You should see the following on your terminal output on successful setup.
-   >
-   > ```bash
-   > [BACKEND] Server is running on port 5000
-   > [BACKEND] Database connected: mongodb://127.0.0.1/wanderlust
-   > ```
+🚀 CI/CD Pipeline Workflow
 
-### Setting up the Frontend
+1️⃣ Pull source code from GitHub
+2️⃣ Install dependencies
+3️⃣ Run SonarQube analysis
+4️⃣ Run OWASP Dependency Check
+5️⃣ Build Docker image
+6️⃣ Scan Docker image using Trivy
+7️⃣ Deploy container
 
-1. **Open a New Terminal**
+# Docker Implementation
+🐳 Docker Implementation
 
-   ```bash
-   cd frontend
-   ```
+Created Dockerfile
 
-2. **Install Dependencies**
+Built custom Docker image
 
-   ```bash
-   npm i
-   ```
+Tagged and managed images
 
-3. **Configure Environment Variables**
+Deployed containerized application
 
-   ```bash
-   cp .env.sample .env.local
-   ```
+Integrated image scanning using Trivy before deployment
 
-4. **Launch the Development Server**
+# security implementation
+🔐 Security Implementation (DevSecOps)
 
-   ```bash
-   npm run dev
-   ```
+Security is integrated into pipeline at multiple stages:
 
-## 🌟 Ready to Contribute?
+Code Quality Check → SonarQube
 
-Kindly go through [CONTRIBUTING.md](https://github.com/krishnaacharyaa/wanderlust/blob/main/.github/CONTRIBUTING.md) to understand everything from setup to contributing guidelines.
+Dependency Vulnerability Scan → OWASP Dependency Check
 
-## 💖 Show Your Support
+Container Image Scan → Trivy
 
-If you find this project interesting and inspiring, please consider showing your support by starring it on GitHub! Your star goes a long way in helping me reach more developers and encourages me to keep enhancing the project.
+Security gates before deployment
 
-🚀 Feel free to get in touch with me for any further queries or support, happy to help :)
+# project structure
+WANDERLUST
+│
+├── .github/
+├── backend/
+├── frontend/
+├── .gitignore
+├── Jenkinsfile
+├── LICENSE
+├── package.json
+├── package-lock.json
+└── README.md
+
+# Implementaion profs
+📸 Proof of Implementation
+
+!.Jenkins successful pipeline
+![Jenkins Pipeline](screenshots/jenkins-pipeline.png)
+SonarQube dashboard
+
+
+Trivy scan result
+
+
+Running Docker container
+![alt text](<Screenshot 2026-02-10 235539.png>)
+
+Ports 
+
+
+# key Learning From This Project
+📚 Key Learnings
+
+Writing production-level Jenkins pipelines
+
+Integrating DevSecOps tools in CI/CD
+
+Docker containerization best practices
+
+Container security scanning with Trivy
+
+Automating secure deployments
+
+Real-world DevSecOps workflow implementation
+
+# Importance Of This  Project
+📌 Why This Project is Important
+
+This project demonstrates my ability to:
+
+Work with existing codebases
+
+Implement secure CI/CD automation
+
+Integrate security tools into DevOps pipelines
+
+Apply DevSecOps best practices
+
+Deploy containerized applications
