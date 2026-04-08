@@ -124,7 +124,7 @@ Ports
 ![port](screenshots/ports.png)
 
 # key Learning From This Project
-📚 Key Learnings
+📚 Key Learnings gg
 
 Writing production-level Jenkins pipelines
 
